@@ -1,0 +1,22 @@
+{
+  "name": "get-sum",
+  "version": "1.0.0",
+  "description": "To get the sum of two numbers",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shameem-reizend/npm_package-get-sum-.git"
+  },
+  "keywords": [
+    "SUM"
+  ],
+  "author": "Shameem",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shameem-reizend/npm_package-get-sum-/issues"
+  },
+  "homepage": "https://github.com/shameem-reizend/npm_package-get-sum-#readme"
+}
